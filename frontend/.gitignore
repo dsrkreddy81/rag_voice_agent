@@ -1,0 +1,15 @@
+# dependencies
+/node_modules
+
+# testing
+/coverage
+
+# next.js
+/.next/
+
+# production
+/build
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

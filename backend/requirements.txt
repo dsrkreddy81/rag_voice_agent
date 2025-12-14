@@ -1,0 +1,12 @@
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-silero
+livekit-api
+llama-index
+llama-index-embeddings-openai
+llama-index-llms-openai
+chromadb
+python-dotenv
+fastapi
+uvicorn
+httpx
